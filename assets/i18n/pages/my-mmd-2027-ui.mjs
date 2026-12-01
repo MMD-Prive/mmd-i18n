@@ -19,7 +19,7 @@ export function installLocale(dict, extra, surface, world) {
   if (codes.includes(query)) remember(query);
   const read = value => rows.get(value)?.[codes.indexOf(lang)] || value;
   const selectors = {
-    home: '#app :is(h1,h2,em,p,strong,small,summary,button,a,span), #home :is(summary,li>a), #member-status strong, [data-mmd-label], .ad button',
+    home: '#app :is(h1,h2,em,p,strong,small,summary,button,a,span), #home :is(summary,li>a,.sigil-dock button), #member-status strong, [data-mmd-label], .ad button',
     verify: '#verify-heading,#app-status,#line-state,#member-state,#mmd-home-line-retry,#mmd-home-mini-app',
     kenji: 'header a,.intro h1,form label,form button,form input,[data-login],[data-choice-label],[data-chat-action],[role=status],[role=log]',
     receipt: '.receipts :is(h1,h2,dt,.back,.cover span,main>p,main>a:not(.item))',
