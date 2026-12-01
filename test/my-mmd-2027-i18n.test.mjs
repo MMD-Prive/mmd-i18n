@@ -18,3 +18,12 @@ test('MY MMD 2027 has parity for Thai, English and Simplified Chinese', async ()
   }
   assert.match(zh['my_mmd_2027.liff.verify_account'], /[\p{Script=Han}]/u);
 });
+
+test('consumer labels have three nonblank strings and unambiguous Thai keys', async () => {
+  const {labels} = await import('../assets/i18n/pages/my-mmd-2027-ui-labels.mjs');
+  assert.equal(new Set(labels.map(row => row[0])).size, labels.length);
+  for (const row of labels) {
+    assert.equal(row.length, 3);
+    for (const value of row) assert.ok(typeof value === 'string' && value.trim());
+  }
+});
