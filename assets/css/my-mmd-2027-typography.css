@@ -1,0 +1,26 @@
+/* MY MMD 2027. Load after the canonical WORLD-06 typography styles. */
+html[data-mmd-app="2027"]:lang(th) body {
+  font-family: var(--mmd-font-th, "LINE Seed Sans TH"), "Noto Sans Thai", sans-serif;
+}
+html[data-mmd-app="2027"]:lang(th) :is(h1, h2, h3) {
+  font-family: var(--mmd-font-th-heading, "Noto Sans Thai"), sans-serif;
+  font-weight: 400;
+  line-height: 1.32;
+}
+html[data-mmd-app="2027"][data-mmd-world="public"]:lang(en) h1 {
+  font-family: var(--mmd-public-display, Canela), "Times New Roman", serif;
+}
+html[data-mmd-app="2027"][data-mmd-world="public"]:lang(en) :is(h2, h3),
+html[data-mmd-app="2027"][data-mmd-world="sigil"]:lang(en) :is(h1, h2, h3) {
+  font-family: "Playfair Display", Georgia, serif;
+}
+html[data-mmd-app="2027"][data-mmd-world="sigil"]:lang(en) body {
+  font-family: Inter, system-ui, sans-serif;
+}
+html[data-mmd-app="2027"][data-mmd-world="sigil"]:lang(en) :is(button, summary, nav, [data-mmd-role="eyebrow"]) {
+  font-family: Outfit, system-ui, sans-serif;
+}
+html[data-mmd-app="2027"]:lang(zh) :is(body, h1, h2, h3, button, input, select, textarea, summary, nav) {
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  line-height: 1.5;
+}
