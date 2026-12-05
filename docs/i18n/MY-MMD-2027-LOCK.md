@@ -15,6 +15,13 @@ Per supersedes the visual skin locked by PR #61 (merge `f14e6f17`) with **Next L
 - SĪGIL page copy must not contain “MMD”, “ทีมงาน” or “เปอร์”; Kenji refers to himself as “ผม”. This does not rename internal API paths, dictionary namespaces or identifiers. The unchanged first Verify page and AD remain explicit exceptions to skin changes.
 - Work through branches and PRs; runtime acceptance is staging-only. No merge, production deploy, Webflow publish or GitHub-to-Lovable synchronization is authorized by this amendment. Record the actual serving Worker versions and source hashes; source approval does not prove authenticated runtime acceptance.
 
+## Owner rule — chat CTAs return to V Final (5 December 2026, 15:40)
+
+- Every CTA that comes from a chat (Kenji, LINE OA, rich menu, ChatGPT / Codex / Claude test chats) must return to **MY MMD V Final** only, through **LIFF QA ID `2012247942-w3oDpgpB`** only.
+- V Final = Next LV + 2027 logos + Kenji SĪGIL Home hero + full SĪGIL lockup: `my-mmd-member-profile` main `ead5574`, `mmd-workers` main `58ed3e4ac`, runtime on `mmd-isolated-qa-staging`.
+- No chat CTA may open the legacy LIFF Digital Home or any other LIFF ID. The first LINE Verify page and the existing AD stay in this journey unchanged.
+- Moving Production customer links (`2010862595-yT4DCEMc`) to this rule is part of the Production release and needs a separate explicit owner approval; the QA LIFF is behind Cloudflare Access and allowed QA LINE accounts, so customers cannot use it before that release.
+
 ## Retained functional and localization contract
 
 The reference release combines the collapsible MY MMD 2027 Home, the [18-state LIFF design review](https://mmd-liff-payment-all-pages-review.mmdspace.chatgpt.site/), and the existing Private Kenji conversation and portrait.
