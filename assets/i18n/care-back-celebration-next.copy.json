@@ -1,0 +1,50 @@
+{
+  "version": "care-back-celebration-next-2026-12-06",
+  "languages": [
+    "th",
+    "en",
+    "zh"
+  ],
+  "pages": {
+    "/promotion/6-years-care-back": {
+      "th": {
+        "finalCallDay": "10 ธ.ค. 2569",
+        "finalCallTime": "23:59 น. เวลาไทย",
+        "finalCallCta": "เช็กสิทธิ์ใน MY MMD",
+        "finalCallNote": "เลื่อนมาหลายรอบ คราวนี้วันสุดท้ายจริง ๆ ครับ ขอบคุณที่รอกันมาถึงวันนี้",
+        "heroFine": "เฉพาะผู้สมัครสมาชิกก่อน 30 ก.ย. 2569 ที่ยังไม่เคยได้รับสิทธิ์โปร 1+1",
+        "benefitIntro": "ปิดตรวจสิทธิ์โปร 1+1 วันที่ 10 ธ.ค. 2569 เวลา 23:59 น. ตามเวลาไทย เฉพาะผู้สมัครสมาชิกก่อน 30 ก.ย. 2569 ที่ยังไม่เคยได้รับสิทธิ์โปร 1+1"
+      },
+      "en": {
+        "finalCallDay": "10 Dec 2026",
+        "finalCallTime": "23:59 Bangkok time",
+        "finalCallCta": "Check in MY MMD",
+        "finalCallNote": "We’ve extended it a few times. This is the final call. Thank you for sticking with us.",
+        "heroFine": "Only for members who signed up before 30 September 2026 and have never received the 1+1 offer.",
+        "benefitIntro": "1+1 eligibility checks close on 10 December 2026 at 23:59 Bangkok time and are only for members who signed up before 30 September 2026 and have never received the offer."
+      },
+      "zh": {
+        "finalCallDay": "2026 年 12 月 10 日",
+        "finalCallTime": "23:59（曼谷时间）",
+        "finalCallCta": "在 MY MMD 查询",
+        "finalCallNote": "延期了几次，这次是最后一轮。感谢您一直等到今天。",
+        "heroFine": "仅限 2026 年 9 月 30 日前注册且从未获得 1+1 优惠的会员。",
+        "benefitIntro": "1+1 优惠资格查询于 2026 年 12 月 10 日 23:59 截止（曼谷时间），仅限 2026 年 9 月 30 日前注册且从未获得该优惠的会员。"
+      }
+    },
+    "/promotion/6-years-care-back/wish": {
+      "th": {
+        "hero": "ฝากคำอวยพร<br>ถึง MMD",
+        "back": "กลับไปหน้า CARE BACK"
+      },
+      "en": {
+        "hero": "A wish<br>for MMD",
+        "back": "Back to CARE BACK"
+      },
+      "zh": {
+        "hero": "为 MMD<br>送上祝福",
+        "back": "返回 CARE BACK"
+      }
+    }
+  }
+}
