@@ -86,10 +86,37 @@
     if(sc!=='en'||el.matches(CANON)||el.hasAttribute('data-mmd-keep')){el.dataset.mmdMigration='keep';return;}
     el.dataset.mmdMigration='migrate';
   }
+  // Each TMIB episode has an open shadow root. Document CSS alone cannot
+  // style it, and the reader replaces its initial loading message asynchronously.
+  const tmib=/^\/tmib(?:\/|$)/.test(path);
+  const readers=new WeakSet();
+  function linkTmibStyles(root){
+    if(root.querySelector('link[data-tmib-type]'))return;
+    const link=document.createElement('link');
+    link.rel='stylesheet';
+    link.dataset.tmibType='';
+    link.href='https://mmd-prive.github.io/mmd-i18n/assets/css/tmib-typography.css?v=1';
+    root.append(link);
+  }
+  function syncTmib(){
+    linkTmibStyles(document.head);
+    document.querySelectorAll('[data-public-episode]').forEach(host=>{
+      const root=host.shadowRoot;
+      if(!root||readers.has(root))return;
+      readers.add(root);
+      function refresh(){
+        root.querySelectorAll('h1,h2,h3').forEach(el=>{el.dataset.mmdScript=scriptOf(el)});
+        linkTmibStyles(root);
+      }
+      refresh();
+      new MutationObserver(refresh).observe(root,{childList:true});
+    });
+  }
   function classify(){
     resolveWorld();if(!W)return;
     if(document.body){document.body.classList.toggle('mmd-prive',W==='public');document.body.classList.toggle('sigil-system',W==='sigil');}
     document.querySelectorAll('h1,h2,h3').forEach(classifyHeading);
+    if(tmib)syncTmib();
   }
   function loadCss(){
     if(document.getElementById('mmd-global-world-06-css'))return;
