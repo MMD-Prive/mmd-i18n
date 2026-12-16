@@ -1,0 +1,68 @@
+/* TMIB — shared by the landing page, ACT index and open episode readers.
+   WORLD-06 supplies the web fonts. Page layouts own sizes, spacing and colour.
+   Override only font properties that the legacy Webflow embeds set locally. */
+:is(#tmib-v3, #tmib-act001, [data-tmib-root]),
+:host([data-public-episode]) {
+  --tmib-text: "LINE Seed Sans TH", "Noto Sans Thai", Tahoma, sans-serif;
+  --tmib-display: var(--mmd-public-display, "Canela", "Times New Roman", serif);
+  --tmib-chapter: var(--mmd-public-editorial, "Playfair Display", Georgia, serif);
+  --tmib-ui: "Outfit", var(--tmib-text);
+  --tmib-chat: ui-monospace, "SFMono-Regular", Consolas, "Courier New", var(--tmib-text);
+  font-family: var(--tmib-text);
+}
+
+/* Webflow landing and ACT pages. The world classifier assigns the script
+   from heading text rather than inheriting the page language. */
+html[data-mmd-world] :is(#tmib-v3, #tmib-act001, [data-tmib-root])
+  :is(p, li, blockquote, figcaption, summary, .ta6-ep-title, .ta5-fact-value) {
+  font-family: var(--tmib-text) !important;
+}
+html[data-mmd-world] :is(#tmib-v3, #tmib-act001, [data-tmib-root])
+  :is(nav a, button, select, small, .label, .rail a, .chapter-list a, .link,
+      .ta5-brand-sub, .ta5-nav-state, .ta5-nav-link, .ta5-kicker, .ta5-chip,
+      .ta5-btn, .ta5-index-no, .ta5-index-label, .ta5-fact-label, .ta6-map-kicker,
+      .ta6-ep-no, .ta6-ep-status, .ta6-branch-link, .ta5-access-link) {
+  font-family: var(--tmib-ui) !important;
+}
+html[data-mmd-world] :is(#tmib-v3, #tmib-act001, [data-tmib-root])
+  :is(.logo, .ta5-brand-main, h1[data-mmd-script="en"]) {
+  font-family: var(--tmib-display) !important;
+  font-weight: 400 !important;
+}
+html[data-mmd-world] :is(#tmib-v3, #tmib-act001, [data-tmib-root])
+  :is(h2, h3)[data-mmd-script="en"] {
+  font-family: var(--tmib-chapter) !important;
+  font-weight: 500 !important;
+}
+html[data-mmd-world] :is(#tmib-v3, #tmib-act001, [data-tmib-root])
+  :is(h1, h2, h3)[data-mmd-script="th"] {
+  font-family: var(--tmib-text) !important;
+  font-weight: 700 !important;
+}
+
+/* Episode typography stays inside the reader. Keep story props such as
+   uniform lettering, sound effects and illustrations in their own styles. */
+:host([data-public-episode]) :is(.book, .reader, p, blockquote, aside, .bubble, .fin, .credits, .titles span) {
+  font-family: var(--tmib-text);
+  font-weight: 400;
+}
+:host([data-public-episode]) :is(h1, h2, h3),
+:host([data-public-episode]) :is(.titles strong, .bubble > b, .bubble > .label) {
+  font-family: var(--tmib-text);
+  font-weight: 700;
+}
+:host([data-public-episode]) :is(h2, h3)[data-mmd-script="en"] {
+  font-family: var(--tmib-chapter);
+  font-weight: 500;
+}
+:host([data-public-episode]) :is(nav, nav span, nav a, select, button, small, .meta,
+                                 .folio, .number, .subtitle, .extra, header a, footer a) {
+  font-family: var(--tmib-ui);
+}
+:host([data-public-episode]) :is(nav a:first-child, .endmark, h1[data-mmd-script="en"]) {
+  font-family: var(--tmib-display);
+  font-weight: 400;
+}
+:host([data-public-episode]) :is(.monitor, .monitor strong, .msg, .msg b) {
+  font-family: var(--tmib-chat);
+}
