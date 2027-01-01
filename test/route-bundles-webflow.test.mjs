@@ -31,7 +31,7 @@ function openRoute(dir,p,{scripts=[],win={},suffix='',runs=1}={}){
 }
 test('build produces canonical bundles without duplicating core',()=>{
  const {dir,manifest}=prepare();
- assert.equal(Object.keys(manifest.bundles).length,11);
+ assert.equal(Object.keys(manifest.bundles).length,12);
  for(const [name,b] of Object.entries(manifest.bundles)){
   const code=fs.readFileSync(path.join(dir,b.filename),'utf8');
   assert.equal((code.match(/SOURCE: i18n.core.v21.js/g)||[]).length,1,name);
@@ -65,6 +65,8 @@ test('each page injects exactly one route-specific SHA/SRI bundle',()=>{
   ['/male-massage/how-to-use','mms-guide'],['/male-massage/therapists/mms','mms-therapists'],
   ['/apply/mms-therapist','mms-apply'],['/shop/products','shop'],
   ['/promotion/6-years-care-back/wish','care-back-wish'],
+  ['/tmib','tmib'],['/trustme/','tmib'],['/tmib/stories','tmib'],
+  ['/tmib/act-001','default'],['/tmib/act-hiei-03','default'],['/trustme/other','default'],
   ['/partner/apply','default'],['/sigil/model/login','default']]){
    const {attached,win}=openRoute(dir,route);
    assert.equal(attached.length,1,route);
