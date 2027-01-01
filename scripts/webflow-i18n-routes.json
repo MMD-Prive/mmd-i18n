@@ -50,6 +50,10 @@
     "tmib": [
       "pages/tmib.js",
       "pages/tmib.runtime.js"
+    ],
+    "pay": [
+      "pages/pay.js",
+      "pages/pay.runtime.js"
     ]
   },
   "routes": [
@@ -126,6 +130,13 @@
         "/tmib",
         "/trustme",
         "/tmib/stories"
+      ]
+    },
+    {
+      "name": "pay",
+      "exact": [
+        "/pay/membership",
+        "/pay/checkout"
       ]
     }
   ]
