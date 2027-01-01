@@ -46,6 +46,10 @@
     "care-back-wish": [
       "care-back-promotion.i18n.js",
       "care-back-wish-submission.i18n.js"
+    ],
+    "tmib": [
+      "pages/tmib.js",
+      "pages/tmib.runtime.js"
     ]
   },
   "routes": [
@@ -114,6 +118,14 @@
       "name": "shop",
       "prefix": [
         "/shop"
+      ]
+    },
+    {
+      "name": "tmib",
+      "exact": [
+        "/tmib",
+        "/trustme",
+        "/tmib/stories"
       ]
     }
   ]

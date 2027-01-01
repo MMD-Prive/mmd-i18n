@@ -1,6 +1,6 @@
 {
   "createdBy": "scripts/build-webflow-i18n-route-bundles.mjs",
-  "loaderIntegrity": "sha384-Fl0yFiI/55CDGn4U51f88u72vT/+/34xJ2yojYzrE9yDMEbyylTWzS314EQsZbMG",
+  "loaderIntegrity": "sha384-dMRsaNQMnunC047nXws26dnGFKAJr9pyMtwn+uArpIc756lWj4mzhNKqWXPXF6kj",
   "bundles": {
     "default": {
       "filename": "default.js",
@@ -122,6 +122,18 @@
         "i18n.dict.js",
         "care-back-promotion.i18n.js",
         "care-back-wish-submission.i18n.js",
+        "completed-pages.registry.js",
+        "i18n.autobind.js",
+        "i18n.core.v21.js"
+      ]
+    },
+    "tmib": {
+      "filename": "tmib.js",
+      "integrity": "sha384-5hlkN5N0X4GdYJpBbS+5jA+AlMBY2qxUIPqi/et1IW7f0K4azOMCUej7K1zvGNq4",
+      "sources": [
+        "i18n.dict.js",
+        "pages/tmib.js",
+        "pages/tmib.runtime.js",
         "completed-pages.registry.js",
         "i18n.autobind.js",
         "i18n.core.v21.js"
